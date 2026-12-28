@@ -1,6 +1,6 @@
 # Fahrzeug / HU — Lesereihenfolge
 
-**Stand:** 2026-11-21 — Gate B FIELD CLOSED (Connected Auth am echten F20)
+**Stand:** 2026-12-28 — RHMI-Gesamtbericht neben den HU-Facts; Gate B FIELD CLOSED (Connected Auth am echten F20)
 
 | # | Dokument | Rolle |
 |---|----------|--------|
@@ -9,8 +9,9 @@
 | 3 | [USB-STORAGE-PLANE.md](USB-STORAGE-PLANE.md) | USB-MSC Tech + GATE-01 / U1–U5 |
 | 4 | [HU-PARAMETER-MATRIX.md](HU-PARAMETER-MATRIX.md) | Ops-Matrix Parameter × Test |
 | 5 | [CONNECTED-AAIDRIVE-STACK.md](CONNECTED-AAIDRIVE-STACK.md) | Pfad C — Gate B CLOSED + Weg A Template |
-| 6 | [iDriveBt.md](iDriveBt.md) | BT/AVRCP/MPRIS2 (Pfad A) |
-| 7 | [FORUM-RESEARCH-AVRCP-COVER-MSC.md](FORUM-RESEARCH-AVRCP-COVER-MSC.md) | Foren Cover/AVRCP/MSC |
+| 6 | [DEVELOPER-RHMI-GESAMTBERICHT.md](DEVELOPER-RHMI-GESAMTBERICHT.md) | RHMI-Gesamtbericht 28.12.: Autorisierung, State24, PiDrive-Menü |
+| 7 | [iDriveBt.md](iDriveBt.md) | BT/AVRCP/MPRIS2 (Pfad A) |
+| 8 | [FORUM-RESEARCH-AVRCP-COVER-MSC.md](FORUM-RESEARCH-AVRCP-COVER-MSC.md) | Foren Cover/AVRCP/MSC |
 
 **MSC-Ops:** [`../betrieb/MSC-AKTUELL.md`](../betrieb/MSC-AKTUELL.md)  
 **Instrument G1–G4:** [`../../../hu-probe/docs/GATES-Connected.md`](../../../hu-probe/docs/GATES-Connected.md)  

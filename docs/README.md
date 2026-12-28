@@ -50,6 +50,7 @@ Sibling-Repos: `esphub/esp32.pidrive` (Gadget-FW) · `hu-probe` (Messsonde) · `
 | [fahrzeug/README.md](fahrzeug/README.md) | **HU-Lesereihenfolge** (Facts / Beschreibung / Connected) | Entwickler | 2026-11-07 |
 | [fahrzeug/FORUM-RESEARCH-AVRCP-COVER-MSC.md](fahrzeug/FORUM-RESEARCH-AVRCP-COVER-MSC.md) | Foren-Auswertung AVRCP/Cover/MSC-Quellen | Entwickler | 2026-11-06 |
 | [fahrzeug/CONNECTED-AAIDRIVE-STACK.md](fahrzeug/CONNECTED-AAIDRIVE-STACK.md) | Connected/AAIdrive Stack (Pfad C) | Entwickler | 2026-11-06 |
+| [fahrzeug/DEVELOPER-RHMI-GESAMTBERICHT.md](fahrzeug/DEVELOPER-RHMI-GESAMTBERICHT.md) | RHMI-Gesamtbericht: Autorisierung, State24, PiDrive-Menü, Screen Mirror | Entwickler | 2026-12-28 |
 | [planung/MENUESTRUKTUR-MSC.md](planung/MENUESTRUKTUR-MSC.md) | Finales MSC-Menü-Zielbild (Baum, Cycle, Stall) | Planung | 2026-10-24 |
 | [archiv/planung/IDEE-USB-MSC-MENUE.md](archiv/planung/IDEE-USB-MSC-MENUE.md) | Idee USB-MSC (Archiv) | Planung | Archiv |
 | [archiv/planung/KONZEPT-USB-MSC.md](archiv/planung/KONZEPT-USB-MSC.md) | Konzept v1 Soft-Paging (Archiv; ersetzt durch MENUESTRUKTUR) | Planung | Archiv |
